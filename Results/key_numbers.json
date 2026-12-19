@@ -1,0 +1,24 @@
+{
+  "counts": {
+    "extracted": 74605,
+    "after dropping rows without lap number / time": 74605,
+    "after attaching official results": 74605,
+    "cleaned (final)": 74605
+  },
+  "cleaned_rows_per_year": {
+    "2022": 23577,
+    "2023": 24422,
+    "2024": 26606
+  },
+  "races_per_split": {
+    "train": 22,
+    "val": 22,
+    "test": 24
+  },
+  "n_sequences": 1354,
+  "n_train_prefixes": 23577,
+  "n_features": 28,
+  "hidden": 128,
+  "n_params_full": 60801,
+  "example_race": "2024_05"
+}

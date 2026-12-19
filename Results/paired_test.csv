@@ -1,0 +1,9 @@
+model,stage,races model better,ties,races baseline better,mean MAE gain,Wilcoxon p
+A: Full (mean of 3 seeds),0.1,10,0,14,-0.052,0.6891
+A: Full (mean of 3 seeds),0.25,11,1,12,0.054,0.879
+A: Full (mean of 3 seeds),0.5,10,2,12,0.021,0.8967
+A: Full (mean of 3 seeds),0.75,8,3,13,-0.04,0.1978
+"A: Full, 3-seed ensemble",0.1,11,0,13,-0.046,0.5854
+"A: Full, 3-seed ensemble",0.25,9,2,13,0.045,0.9351
+"A: Full, 3-seed ensemble",0.5,9,5,10,0.057,0.4685
+"A: Full, 3-seed ensemble",0.75,7,6,11,-0.034,0.382
