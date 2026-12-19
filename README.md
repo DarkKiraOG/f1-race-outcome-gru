@@ -1,7 +1,6 @@
-# F1 race outcome prediction with a GRU
+# Does a GRU beat the current order at predicting F1 results?
 
-Introduction to Machine Learning, final project (Option 1).
-Rizwan G. Mir (5020251045) and Quayim (1020241774).
+Introduction to Machine Learning, final project.
 
 A GRU (gated recurrent neural network) reads a driver's laps in order and predicts the driver's
 final finishing position. We compare it with the simple baseline "the current race order is the final order"
